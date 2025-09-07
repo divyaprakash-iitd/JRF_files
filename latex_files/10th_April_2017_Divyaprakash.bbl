@@ -1,0 +1,44 @@
+% $ biblatex auxiliary file $
+% $ biblatex version 2.6 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\entry{babrauskas1983estimating}{article}{}
+  \name{author}{1}{}{%
+    {{}%
+     {Babrauskas}{B.}%
+     {Vytenis}{V.}%
+     {}{}%
+     {}{}}%
+  }
+  \list{publisher}{1}{%
+    {Springer}%
+  }
+  \strng{namehash}{BV1}
+  \strng{fullhash}{BV1}
+  \field{sortinit}{B}
+  \field{number}{4}
+  \field{pages}{251\bibrangedash 261}
+  \field{title}{Estimating large pool fire burning rates}
+  \field{volume}{19}
+  \field{journaltitle}{Fire technology}
+  \field{year}{1983}
+\endentry
+
+\lossort
+\endlossort
+
+\endinput

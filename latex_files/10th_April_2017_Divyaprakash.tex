@@ -1,0 +1,311 @@
+\documentclass[11pt]{beamer}
+%\usetheme{Antibes}
+\usepackage[backend=bibtex]{biblatex}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{multimedia}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{calc}
+\usepackage{tikz}
+\usepackage{listings}
+\usepackage{ragged2e}
+\usetikzlibrary{mindmap}
+\usepackage{tikz}
+\usepackage{siunitx}
+\usepackage{verbatim}
+\usepackage{bm}
+\usepackage{array} 
+\usepackage{multirow}
+\usepackage{colortbl}
+\usetikzlibrary{shapes.geometric, arrows}
+\definecolor{class}{RGB}{215, 189, 226}
+\setbeamercolor{block title}{bg=class,fg=black}
+\usepackage[framemethod=TikZ]{mdframed}
+\mdfdefinestyle{MyFrame}{%
+    linecolor=white,
+    outerlinewidth=0pt,
+    roundcorner=20pt,
+    innertopmargin=2pt,
+    innerbottommargin=2pt,
+    innerrightmargin=2pt,
+    innerleftmargin=2pt,
+    backgroundcolor=class
+} 
+
+\lstdefinestyle{customc}
+{				
+	language=C++,
+    basicstyle=\ttfamily,
+    %basicstyle=\tiny,
+    keywordstyle=\color{blue}\ttfamily,
+    stringstyle=\color{red}\ttfamily,
+    commentstyle=\color{green!60!black}\ttfamily,
+    morecomment=[l][\color{magenta}]{\#},
+    breaklines=true,
+    numbers=left
+}
+
+\tikzstyle{startstop} = [rectangle, rounded corners, minimum width=3cm, minimum height=1cm,text centered, draw=black, fill=red!30]
+\tikzstyle{process} = [rectangle, rounded corners, minimum width=1cm, minimum height=1cm, text centered, draw=white, fill=class]
+\tikzstyle{arrow} = [thick,->,>=stealth]
+
+\addtobeamertemplate{block begin}{}{\justifying}  %new code
+
+\author{Divyaprakash}
+\title{Progress Report}
+%\setbeamercovered{transparent} 
+%\setbeamertemplate{navigation symbols}{} 
+%\logo{\includegraphics[scale=0.1]{IIT_Gandhinagar_Logo}} 
+% logo of my university
+\titlegraphic{\includegraphics[width=3cm]{IIT_Gandhinagar_Logo}}
+
+\institute{Indian Institute of Technology Gandhinagar} 
+\date{10th April 2017} 
+%\subject{} 
+\bibliography{10th_April_2017_Divyaprakash.bib}
+
+\begin{document}
+
+
+% FRAME - 0 
+\begin{frame}
+\maketitle
+\end{frame}
+
+%\begin{frame}
+%\tableofcontents
+%\end{frame}
+
+
+% FRAME - II 
+\begin{frame}[fragile, shrink = 20] {Project Components}
+\begin{comment}
+# This flowchart/mindmap if for me to put the several topics involved into context. I add new topics to this list as I come across them. 
+# Modelling of our problem requires a combination of four components, which are
+1. Fluid
+2. Structural
+3. Chemical
+4. Computer programming in C++
+\end{comment}
+\begin{tikzpicture}[grow cyclic, text width=2.7cm, align=flush center, 
+    level 1/.append style={level distance=4cm,sibling angle=90},
+    level 2/.append style={level distance=4cm,sibling angle=90},
+    level 3/.append style={level distance=2cm,sibling angle=90},
+    level 4/.append style={level distance=2cm,sibling angle=90}]
+
+\node [process, circle]{Computational Modelling of Fire Extinguisher}
+%%%%%%%%%% MPM
+   child { node {MPM (Structural)}
+        child { node {FEM}
+        	child {node {Transient}}
+        	child {node {Linear}}
+			child { node {Non-Linear}
+			child [clockwise from=-45] {node {Non-Linearity}
+				child {node {Geometry}}
+				child {node {Contact}}
+				child [clockwise from=135+90] {node {Material}}			
+			}                
+        }
+        }
+        child { node {Continuum Mechanics}
+			child {node {Constitutive Models}
+				child [clockwise from=0+30+60+180+20+10+10] {node {Hyperelastic}}
+				child {node {Hypoelastic}}
+				child [clockwise from=0+30+200] {node {Viscoelastic}}			
+			}        
+        }
+        } 
+%%%%%%%%%% MPMICE
+    child { node {MPMICE (Chemical)}
+        child [clockwise from=-45]{ node {Combustion Reaction Modelling}
+			child [clockwise from=0]{node {Deflagration}
+				child [clockwise from=45+90+180] {node {Explosive Deformation Modeling}}			
+			}
+			child [clockwise from=0] {node {Detonation}}
+			child [clockwise from=135+90] {node {DDT}} 
+			child [clockwise from=135+90+180+90, level distance=2.5cm] {node [process, rectangle] {Fire Modeling}}       
+        }
+    }    
+%%%%%%%%%% ICE
+    child { node {ICE (Fluid)}
+        child { node {Computational Fluid Dynamics}}        
+    }   
+%%%%%%%%%% C++    
+    child { node {Uintah Source Code}
+        child { node {Code Structure Identification}}
+    };
+\end{tikzpicture}
+\end{frame}
+
+\begin{frame}
+\frametitle{Combustion Modeling in FDS} 
+\begin{itemize} 
+\justifying 
+\item FDS: Fire Dynamics Simulator 
+\item It solves the large eddy simulation form of the Navier-Stokes Equations. 
+\item Low-speed
+\item Thermally-driven flow
+\item The spread of fire and it's supression required for the current project maybe studied with this software.
+\item The spread of fire due to combustion of n-Heptane fuel in a steel container is simulated.  
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Combustion Source: HRRPUA}
+\begin{itemize}
+\justifying
+\item The \textbf{Size of the Fire} is specified in terms of the \textbf{Heat Release Rate} in \si{\kilo\watt}. 
+\item $HRRPUA = \dot{m}\Delta{H}$
+	\begin{itemize}
+	\justifying
+	\item[--] HRRPUA: Heat Release Rate Per Unit Area (\si{\kilo\watt\per\square\meter})
+	\item[--] $\dot{m}$: Mass loss rate (\si{\kilo\gram\per\meter\squared\per\second})
+	\item[--] $\Delta{H}$: Heat of Combustion (\si{\kilo\joule\per\kilo\gram})
+	\end{itemize}
+\item For \textbf{n-Heptane}\footfullcite{babrauskas1983estimating}, $\dot{m}=0.101 \ \si{\kilo\gram\per\meter\squared\per\second}$ and $\Delta{H}=44600 \  \si{\kilo\joule\per\kilo\gram}$. Thus for an area of (0.25mX0.25m), the \textbf{Size of the fire} is 281.54\si{\kilo\watt} 
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Combustion Source: n-Heptane Pyrolysis in a Pan}
+\begin{itemize}
+\justifying
+\item Fuel is kept in a rectangular pan(0.25mX0.25mX0.1m). 
+\item The depth of the fuel is 0.05m. 
+\item The simple pyrolysis model of FDS based on its inbuilt properties of n-Heptane is used for this simulation. 
+\end{itemize}
+\begin{figure}
+\centering
+%\def\svgwidth{\columnwidth}
+\def\svgscale{0.6}
+\input{pan.pdf_tex}
+%\resizebox{5cm}{!}{\input{stress_strain.pdf_tex}}
+\end{figure}
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Material Properties} 
+\begin{itemize}
+\item n-Heptane
+	\begin{itemize}
+	\item Chemical Formula: $C_{7}H_{16}$
+	\item Density: 684 \si{\kilo\gram\per\cubic\meter}
+	\item Soot Yield: 0.037
+	\item Emissivity: 1.0
+	\end{itemize}
+\item Steel 
+	\begin{itemize}
+	\item Density: 7850 \si{\kilo\gram\per\cubic\meter}
+	\item Emissivity: 1.0
+	\end{itemize}
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Numerical Simulation: Fire in a Container}
+Dimensions: 
+\begin{itemize}
+\item Computational Domain: 2m X 2m X 5m
+\item Steel Container: 1m X 1m X 1m
+\end{itemize}
+\begin{figure}
+\centering
+%\def\svgwidth{\columnwidth}
+\def\svgscale{0.6}
+\input{boxes.pdf_tex}
+%\resizebox{5cm}{!}{\input{stress_strain.pdf_tex}}
+%\caption{\centering Stress v/s strain plot showing the various regimes of material deformation.}
+\end{figure}
+\end{frame}
+
+
+\begin{frame}[fragile]
+\frametitle{Computational Mesh} 
+\begin{columns}
+\begin{column}{0.6\textwidth}
+The domain was divided into three different meshes
+\begin{itemize}
+\item Fine: 100 X 100 X 100 
+\item Medium: 50 X 50 X 50 
+\item Coarse: 25 X 25 X 12
+\end{itemize}
+\vspace{1cm} 
+Multiple meshes can be solved parallely using MPI in FDS. 
+\end{column}
+\begin{column}{0.4\textwidth}
+\centering
+\includegraphics[scale=0.25]{mesh}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}
+\frametitle{Problem Setup in FDS} 
+\begin{columns}
+\begin{column}{0.6\textwidth}
+\begin{itemize}
+\item Two simulations are performed in FDS.
+	\begin{itemize}
+	\item[--] HRRPUA
+	\item[--] Pyrolysis
+	\end{itemize}
+\item The top of the steel container is covered 50\%.
+\item All sides except bottom of the domain is \textbf{Open}, which implies that ambient conditions are applied at those boundaries.  
+\end{itemize}
+\end{column}
+\begin{column}{0.4\textwidth}
+\centering
+\includegraphics[scale=0.2]{box_fire}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}
+\frametitle{Results: HRRPUV and Soot}
+\begin{center}
+\movie[height = 0.6\textwidth, width = 0.8\textwidth, poster, loop, showcontrols] {}{pyrolysis_soot_flame.avi}
+\end{center}
+\end{frame}
+
+\begin{frame}
+\frametitle{Results: Temperature}
+\begin{center}
+\movie[height = 0.6\textwidth, width = 0.8\textwidth, poster, loop, showcontrols] {}{pyrolysis_temp.avi}
+\end{center}
+\end{frame}
+
+\begin{frame}
+\frametitle{Wall Temperature} 
+\centering
+\includegraphics[scale=0.2]{wall_temp}
+\end{frame}
+
+\begin{frame}
+\frametitle{Regression Rate of Pure AP}
+\begin{itemize}
+\justifying
+\item The regression rate observed (about 80\si{\meter\per\second}) doesn't agree with the reported data. 
+\item This is probably due the use of the WSB model, which is more suitable for PBX. 
+\item Therefore, the BDP model needs to be implemented in Uintah. 
+\end{itemize}
+\begin{center}
+\movie[height = 0.5\textwidth, width = 0.8\textwidth, poster, loop, showcontrols] {}{regression.mpg}
+\end{center}
+\end{frame}
+
+\begin{frame}
+\frametitle{Summary}
+\begin{itemize}
+\item Fire in a partially closed container was simulated using FDS. 
+\item The results obtained are to be analyzed and validated. 
+\item The supression of fire in FDS is to be studied.
+\item The regression rate of pure AP using Uintah's WSB model isn't in aggrement with the reported values. 
+\item The BDP model is to be implemented in the source code of Uintah. 
+\end{itemize}
+\end{frame}
+
+\end{document}

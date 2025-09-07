@@ -1,0 +1,61 @@
+This is BibTeX, Version 0.99d (TeX Live 2015/Debian)
+Capacity: max_strings=35307, hash_size=35307, hash_prime=30011
+The top-level auxiliary file: 10th_April_2017_Divyaprakash.aux
+The style file: biblatex.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: 10th_April_2017_Divyaprakash-blx.bib
+Database file #2: 10th_April_2017_Divyaprakash.bib
+Biblatex version: 3.3
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
+You've used 2 entries,
+            6047 wiz_defined-function locations,
+            1136 strings with 8261 characters,
+and the built_in function-call counts, 4277 in all, are:
+= -- 190
+> -- 145
+< -- 32
++ -- 64
+- -- 48
+* -- 216
+:= -- 455
+add.period$ -- 0
+call.type$ -- 2
+change.case$ -- 19
+chr.to.int$ -- 34
+cite$ -- 2
+duplicate$ -- 356
+empty$ -- 425
+format.name$ -- 49
+if$ -- 975
+int.to.chr$ -- 0
+int.to.str$ -- 3
+missing$ -- 0
+newline$ -- 44
+num.names$ -- 52
+pop$ -- 354
+preamble$ -- 1
+purify$ -- 20
+quote$ -- 0
+skip$ -- 259
+stack$ -- 0
+substring$ -- 197
+swap$ -- 120
+text.length$ -- 39
+text.prefix$ -- 1
+top$ -- 1
+type$ -- 64
+warning$ -- 0
+while$ -- 69
+width$ -- 0
+write$ -- 41

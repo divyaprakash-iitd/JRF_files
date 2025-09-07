@@ -1,0 +1,17 @@
+\frametitle{Computational Mesh}
+\begin{columns}
+\begin{column}{0.6\textwidth}
+The domain was divided into three different meshes
+\begin{itemize}
+\item Fine: 100 X 100 X 100
+\item Medium: 50 X 50 X 50
+\item Coarse: 25 X 25 X 12
+\end{itemize}
+\vspace{1cm}
+Multiple meshes can be solved parallely using MPI in FDS.
+\end{column}
+\begin{column}{0.4\textwidth}
+\centering
+\includegraphics[scale=0.25]{mesh}
+\end{column}
+\end{columns}

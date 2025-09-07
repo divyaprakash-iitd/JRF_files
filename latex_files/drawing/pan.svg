@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 744.09448819 1052.3622047"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="pan.svg">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="-372.04724 : 175.3937 : 0"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="372.04725 : 175.3937 : 0"
+       inkscape:persp3d-origin="372.04724 : 350.7874 : 1"
+       id="perspective4136" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="-372.04724 : 175.3937 : 0"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="372.04725 : 175.3937 : 0"
+       inkscape:persp3d-origin="371.94769 : 380.75602 : 1"
+       id="perspective4136-3" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="461.48809"
+     inkscape:cy="647.26979"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1056"
+     inkscape:window-x="0"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       sodipodi:type="inkscape:box3d"
+       id="g4138"
+       style="fill:#aa00d4;fill-opacity:1;stroke:#000000;stroke-width:0.9755736;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:perspectiveID="#perspective4136"
+       inkscape:corner0="0.40421535 : 0.16987062 : 0 : 1"
+       inkscape:corner7="-0.022252295 : 0.13919794 : 0.35649895 : 1">
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4150"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.59680271;stroke-miterlimit:4;stroke-dasharray:3.58081627, 3.58081627;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:box3dsidetype="11"
+         d="m 354.29449,398.2797 158.6661,74.79974 0,30.67268 -158.6661,-74.79974 z"
+         points="512.96059,473.07944 512.96059,503.75212 354.29449,428.95238 354.29449,398.2797 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4140"
+         style="fill:#00ec00;fill-opacity:1"
+         inkscape:box3dsidetype="6"
+         d="m 221.66003,460.80737 0,30.67268 132.63446,-62.52767 0,-30.67268 z"
+         points="221.66003,491.48005 354.29449,428.95238 354.29449,398.2797 221.66003,460.80737 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4148"
+         style="fill:#999999;fill-opacity:1;stroke:#000000;stroke-width:0.9755736;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:box3dsidetype="13"
+         d="m 221.66003,491.48005 158.66611,74.79974 132.63445,-62.52767 -158.6661,-74.79974 z"
+         points="380.32614,566.27979 512.96059,503.75212 354.29449,428.95238 221.66003,491.48005 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4142"
+         style="fill:#ccffaa;fill-opacity:1;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="5"
+         d="M 221.66003,460.80737 380.32614,535.60711 512.96059,473.07944 354.29449,398.2797 Z"
+         points="380.32614,535.60711 512.96059,473.07944 354.29449,398.2797 221.66003,460.80737 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4146"
+         style="fill:#999999;fill-opacity:1;stroke-width:0.97600001;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="14"
+         d="m 380.32614,535.60711 0,30.67268 132.63445,-62.52767 0,-30.67268 z"
+         points="380.32614,566.27979 512.96059,503.75212 512.96059,473.07944 380.32614,535.60711 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4144"
+         style="fill:#999999;fill-opacity:1;stroke-width:0.97600001;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="3"
+         d="m 221.66003,460.80737 158.66611,74.79974 0,30.67268 -158.66611,-74.79974 z"
+         points="380.32614,535.60711 380.32614,566.27979 221.66003,491.48005 221.66003,460.80737 " />
+    </g>
+    <g
+       sodipodi:type="inkscape:box3d"
+       id="g4138-6"
+       style="fill:#aa00d4;fill-opacity:1;stroke:#000000;stroke-width:0.9755736;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:perspectiveID="#perspective4136-3"
+       inkscape:corner0="0.40421535 : 0.16987062 : 0 : 1"
+       inkscape:corner7="-0.022252295 : 0.13919794 : 0.35649895 : 1">
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4142-5"
+         style="fill:none;fill-opacity:1;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="5"
+         d="m 221.56048,430.83875 158.66611,74.79974 132.63445,-62.52767 -158.6661,-74.79974 z"
+         points="380.22659,505.63849 512.86104,443.11082 354.19494,368.31108 221.56048,430.83875 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4150-7"
+         style="fill:#999999;fill-opacity:1;stroke:#000000;stroke-width:0.59680271;stroke-miterlimit:4;stroke-dasharray:3.58081627, 3.58081627000000013;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:box3dsidetype="11"
+         d="m 354.19494,368.31108 158.6661,74.79974 0,30.67268 -158.6661,-74.79974 z"
+         points="512.86104,443.11082 512.86104,473.7835 354.19494,398.98376 354.19494,368.31108 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4140-5"
+         style="fill:#999999;fill-opacity:1"
+         inkscape:box3dsidetype="6"
+         d="m 221.56048,430.83875 0,30.67268 132.63446,-62.52767 0,-30.67268 z"
+         points="221.56048,461.51143 354.19494,398.98376 354.19494,368.31108 221.56048,430.83875 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4148-3"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.9755736;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:box3dsidetype="13"
+         d="M 221.56048,461.51143 380.22659,536.31117 512.86104,473.7835 354.19494,398.98376 Z"
+         points="380.22659,536.31117 512.86104,473.7835 354.19494,398.98376 221.56048,461.51143 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4146-6"
+         style="fill:#999999;fill-opacity:1;stroke-width:0.97600001;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="14"
+         d="m 380.22659,505.63849 0,30.67268 132.63445,-62.52767 0,-30.67268 z"
+         points="380.22659,536.31117 512.86104,473.7835 512.86104,443.11082 380.22659,505.63849 " />
+      <path
+         sodipodi:type="inkscape:box3dside"
+         id="path4144-2"
+         style="fill:#999999;fill-opacity:1;stroke-width:0.97600001;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:0"
+         inkscape:box3dsidetype="3"
+         d="m 221.56048,430.83875 158.66611,74.79974 0,30.67268 -158.66611,-74.79974 z"
+         points="380.22659,505.63849 380.22659,536.31117 221.56048,461.51143 221.56048,430.83875 " />
+    </g>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.30003393px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 364.49009,449.99538 c 0,0 36.06904,-69.66399 169.87349,-74.11063"
+       id="path4192"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:23.74938583px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="483.19016"
+       y="371.22971"
+       id="text4194"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4196"
+         x="483.19016"
+         y="371.22971">n-Heptane</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:23.74938583px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="88.593597"
+       y="551.40601"
+       id="text4194-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4196-7"
+         x="88.593597"
+         y="551.40601">Steel Pan</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 250,499.50506 c -17.85714,38.57143 -47.14286,47.14286 -47.14286,47.14286"
+       id="path4249"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>
